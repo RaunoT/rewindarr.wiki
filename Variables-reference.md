@@ -1,7 +1,7 @@
 ## Required variables
 
 - `NEXT_PUBLIC_TAUTULLI_URL` - the URL where your Tautulli instance is located. If it's not running on a custom domain, use a private network address instead of localhost to allow Docker to access it.
-  - Example: NEXT_PUBLIC_TAUTULLI_URL=http://192.168.1.2:8181.
+  - Example: _NEXT_PUBLIC_TAUTULLI_URL=http://192.168.1.2:8181_.
 - `TAUTULLI_API_KEY` - found in Tautulli under "Settings > Web Interface > API > API Key".
 - `TMDB_API_KEY` - used for fetching ratings.
 - `PLEX_HOSTNAME` & `PLEX_PORT` - required to get your server ID via the Plex API, which allows setting deeplinks to open your media items.
@@ -18,9 +18,9 @@
 - `NEXT_PUBLIC_IS_DASHBOARD_DISABLED` - allows disabling Dashboard.
 - `NEXT_PUBLIC_IS_DASHBOARD_USERS_DISABLED` - allows disabling the "Users" page in Dashboard.
 - `NEXT_PUBLIC_EXCLUDED_DASHBOARD_STATS` - allows disabling individual statistics from Dashboard pages.
-  - Accepted values: duration,plays,users,requests.
+  - Accepted values: _duration,plays,users,requests_.
 - `NEXT_PUBLIC_EXCLUDED_LIBRARIES` - used for excluding libraries from Rewind and Dashboard.
   - Accepted values: library names, separated by a comma.
-  - Example: NEXT_PUBLIC_EXCLUDED_LIBRARIES=Movies,Music,TV Shows.
+  - Example: _NEXT_PUBLIC_EXCLUDED_LIBRARIES=Movies,Music,TV Shows_.
 - `NEXT_PUBLIC_STATISTICS_START_DATE` - sets the starting date for the "All time" option in Dashboard.
   - Expects YYYY-MM-DD format and will default to 2018-01-01.
