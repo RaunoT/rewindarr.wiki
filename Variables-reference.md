@@ -1,5 +1,3 @@
-# Variables reference
-
 ## Required variables
 
 - `NEXT_PUBLIC_TAUTULLI_URL` - the URL where your Tautulli instance is located. If it's not running on a custom domain, use a private network address instead of localhost to allow Docker to access it.
